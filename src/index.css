@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-sm: initial;
+  --breakpoint-md: initial;
+  --breakpoint-lg: 1023px; /* Edits the lg breakpoint value */
+  --breakpoint-xl: initial;
+  --breakpoint-2xl: initial;
+}
+
+/* @theme {
+  --breakpoint-xl: initial;
+  --breakpoint-2xl: initial;
+} */
+
+@layer base {
+  :root {
+    @apply text-[rgba(255,255,255,0.87)] bg-[radial-gradient(72.66%_72.66%_at_50%_21.09%,#123B5A_0%,#1D1D1D_100%)];
+  }
+
+  body {
+    @apply grid place-items-center min-w-[320px] min-h-screen relative m-0;
+  }
+}
+
+
+
+svg {
+  will-change: transform;
+}
+
+img {
+  image-rendering: auto;
+  backface-visibility: hidden;
+}
