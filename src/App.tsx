@@ -59,7 +59,7 @@ export function App() {
             alt="group"
             loading="lazy"
             onLoad={() => setIsLoaded(true)}
-            className={`absolute top-0 right-0 h-[40vh] ${isMobile ? "hidden" : isTablet ? "hidden" : "flex h-[86vh] xl:h-[93vh]"} object-cover transition-opacity duration-700 ${isLoaded ? "opacity-100" : "opacity-0"}`}
+            className={`absolute top-0 right-0 h-[40vh] ${isMobile ? "hidden" : isTablet ? "hidden" : "flex h-[93vh] xl:h-[95vh]"} object-cover transition-opacity duration-700 ${isLoaded ? "opacity-100" : "opacity-0"}`}
           />
           <img
             src={mobile_group}
