@@ -40,7 +40,7 @@ export function App() {
         src={mobile_vector}
         alt="mobile_vector"
         loading="lazy"
-        className="absolute top-0 left-0 object-cover lg:hidden"
+        className="absolute top-0 left-0 object-cover lg:hidden -z-5"
       />
       <div
         className={`absolute  right-0 w-full h-full ${isMobile ? "top-[38%]" : isTablet ? "top-[25%]" : "top-0"}`}
@@ -85,7 +85,7 @@ export function App() {
         >
           <h1
             className={`font-['Oswald'] font-bold leading-[1.1] 
-                   text-3xl text-center  ${isMobile ? "text-4xl" : isTablet ? "text-5xl" : "text-[clamp(2.5rem,4vw,5rem)] text-left whitespace-pre-line"}`}
+                   text-3xl text-center ${isMobile ? "text-4xl" : isTablet ? "text-5xl" : "text-[clamp(2.5rem,4vw,5rem)] text-left whitespace-pre-line"}`}
           >
             {commingSoon.title}
           </h1>
@@ -117,7 +117,7 @@ export function App() {
                   <img
                     src={linkdin}
                     alt="linkedin"
-                    className="w-[1.5vw] min-w-4.5"
+                    className="w-[1.4vw] min-w-4.5"
                   />
                 </a>
                 <a
@@ -127,7 +127,7 @@ export function App() {
                   <img
                     src={facebook}
                     alt="facebook"
-                    className="w-[1.5vw] min-w-4.5"
+                    className="w-[1.4vw] min-w-4.5"
                   />
                 </a>
 
@@ -135,7 +135,7 @@ export function App() {
                   <img
                     src={twitter}
                     alt="twitter"
-                    className="w-[1.3vw] min-w-4"
+                    className="w-[1vw] min-w-4"
                   />
                 </a>
               </div>
@@ -145,7 +145,7 @@ export function App() {
             <div
               className={`${isMobile || isTablet ? "mt-2" : "mt-[14vh]"} text-[clamp(0.8rem,1vw,1rem)] text-[#54C1BF]`}
             >
-              Connect: &nbsp; Email: info@distronix.com
+              Connect: info@distronix.com
             </div>
           </div>
         </div>
